@@ -26,19 +26,19 @@ class Mesimon < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.26/mesimon-v0.1.0-beta.26-aarch64-apple-darwin.tar.gz"
-      sha256 "e86ff82144f3f81f5616f53e02e6ae8eb125fc6b3ec5f5df47577be856581c0e"
+      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.27/mesimon-v0.1.0-beta.27-aarch64-apple-darwin.tar.gz"
+      sha256 "7ef39e352c5f204cf9646b9d4e52541d414578c483595aacd7cd5cc6bf95ea71"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.26/mesimon-v0.1.0-beta.26-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8920391f457b5a3b5a44a2975dccb47c1215ea2b28d1c6cf72b352dadba281a5"
+      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.27/mesimon-v0.1.0-beta.27-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f4260a175b579a279bc1803c0e8c19ade03cbd3cf419b27951fd15bee4fc82e0"
     end
     on_arm do
-      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.26/mesimon-v0.1.0-beta.26-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "623c77bd0a2a9fb5525a643048bae0cee79240fb9a4c19fd12eeefb75cd3a797"
+      url "https://github.com/amitozalvo/mesimon-releases/releases/download/v0.1.0-beta.27/mesimon-v0.1.0-beta.27-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "339dadd010326a4a9c0dbb3f459c9b1c841efada26fe3d4d20cae4b8aceb4936"
     end
   end
 
